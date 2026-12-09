@@ -1,0 +1,23 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Saved models and training checkpoints
+*.h5
+*.keras
+*.ckpt
+checkpoints/
+
+# Datasets: download separately, see README
+data/
+datasets/
+kaggle/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
