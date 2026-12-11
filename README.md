@@ -2,7 +2,7 @@
 
 Deep learning project that classifies medical X-ray images into nine classes covering
 tuberculosis, pneumonia and knee osteoarthritis. It was built as a graduation project at the
-Faculty of Artificial Intelligence, Kafr El-Sheikh University (class of 2024-2025) by Khaled
+Faculty of Artificial Intelligence, Kafr El-Sheikh University (class of 2026) by Khaled
 Ibrahim and two teammates, supervised by Dr. Esraa Hassan.
 
 This repository contains the notebook with the custom CNN experiments. The X-ray images are not
@@ -114,7 +114,7 @@ interpreted the results, and wrote the thesis.
 ## Author and team
 
 Author: Khaled Ibrahim, Faculty of Artificial Intelligence, Kafr El-Sheikh University, class of
-2024-2025. Built with two teammates. Supervisor: Dr. Esraa Hassan. The graduation thesis lists
+2026. Built with two teammates. Supervisor: Dr. Esraa Hassan. The graduation thesis lists
 the full author list.
 
 ## License
