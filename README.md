@@ -71,7 +71,11 @@ Kaggle and Colab GPUs.
 The project's reported results, including the comparison between the custom CNN, VGG-16 and
 ResNet, are written up in the graduation thesis. The VGG-16 and ResNet runs were done outside
 this notebook and their code is not part of this repository; what is published here is the
-custom CNN work. No accuracy numbers are quoted in this README.
+custom CNN work.
+
+The confirmed result is VGG-16 at 94.48% test accuracy on the held-out test set, the best
+result reported in the graduation project paper. No accuracy figure is quoted here for the
+custom CNN or for ResNet, because those numbers are not confirmed.
 
 ## Repository contents
 
